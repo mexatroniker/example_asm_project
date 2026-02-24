@@ -1,8 +1,8 @@
 
-.section .asmcode
+.section .text.asmcode
 					
 @ ------------------------------
-.global RCC_SETUP
+.GLOBAL RCC_SETUP
 RCC_SETUP: @ HSI_48 MHz
 
 					LDR   R1, = PERIPH_BB_BASE + ( RCC_BASE + RCC_CR ) * 32 @ загрузим адрес регистра CR в R0

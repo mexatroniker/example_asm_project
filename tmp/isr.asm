@@ -1,9 +1,9 @@
-.syntax unified     @ синтаксис исходного кода
-.thumb              @ тип используемых инструкций Thumb
-.cpu cortex-m3      @ процессор
+.SYNTAX unified     @ синтаксис исходного кода
+.THUMB              @ тип используемых инструкций Thumb
+.CPU cortex-m3      @ процессор
 @ ------------
 
-.SECTION   .vectors
+.section .text.vectors
 
 @ таблица векторов прерываний
 .word     _STACK_END             @ 0x0000 Вершина стека

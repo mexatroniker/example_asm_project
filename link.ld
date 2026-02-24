@@ -14,12 +14,12 @@ MEMORY
 
 SECTIONS
 {
-     .code : {
+     .text : {
           . = ALIGN(4);
-          *(.vectors);   /* Указатели векторов прерываний */
-          *(.text);      /*  */
-          *(.asmcode);   /* Текст программы */
-          *(.rodata);    /* Константы  */
+          *(.text.vectors);   /* Указатели векторов прерываний */
+          *(.text.text);      /*  */
+          *(.text.asmcode);   /* Текст программы */
+          *(.text.rodata);    /* Константы  */
      } > FLASH
      .bss : {
           . = ALIGN(4);

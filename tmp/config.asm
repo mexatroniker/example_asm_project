@@ -1,12 +1,12 @@
-.syntax unified     @ синтаксис исходного кода
-.thumb              @ тип используемых инструкций Thumb
-.cpu cortex-m3      @ процессор
+.SYNTAX unified     @ синтаксис исходного кода
+.THUMB              @ тип используемых инструкций Thumb
+.CPU cortex-m3      @ процессор
 @ ------------
 
-.section .asmcode
+.section .text.asmcode
 					
 @ ------------------------------
-.global RCC_SETUP
+.GLOBAL RCC_SETUP
 RCC_SETUP: @ HSI_48 MHz
 
 					LDR    R1, =0x42000000+(0x21000+0x0)*32 @ загрузим адрес регистра CR в R0@ загрузим адрес регистра CR в R0

@@ -1,0 +1,160 @@
+
+C:\Dokumente\GitHub\example_asm_project\tmp\project.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08000000 <IRQ_ADC1_2-0x130>:
+ 8000000:	20005000 	.word	0x20005000
+ 8000004:	08000175 	.word	0x08000175
+ 8000008:	08000131 	.word	0x08000131
+ 800000c:	08000131 	.word	0x08000131
+ 8000010:	08000131 	.word	0x08000131
+ 8000014:	08000131 	.word	0x08000131
+ 8000018:	08000131 	.word	0x08000131
+	...
+ 800002c:	08000131 	.word	0x08000131
+ 8000030:	08000131 	.word	0x08000131
+ 8000034:	00000000 	.word	0x00000000
+ 8000038:	08000131 	.word	0x08000131
+ 800003c:	08000131 	.word	0x08000131
+ 8000040:	08000131 	.word	0x08000131
+ 8000044:	08000131 	.word	0x08000131
+ 8000048:	08000131 	.word	0x08000131
+ 800004c:	08000131 	.word	0x08000131
+ 8000050:	08000131 	.word	0x08000131
+ 8000054:	08000131 	.word	0x08000131
+ 8000058:	08000131 	.word	0x08000131
+ 800005c:	08000131 	.word	0x08000131
+ 8000060:	08000131 	.word	0x08000131
+ 8000064:	08000131 	.word	0x08000131
+ 8000068:	08000131 	.word	0x08000131
+ 800006c:	08000131 	.word	0x08000131
+ 8000070:	08000131 	.word	0x08000131
+ 8000074:	08000131 	.word	0x08000131
+ 8000078:	08000131 	.word	0x08000131
+ 800007c:	08000131 	.word	0x08000131
+ 8000080:	08000131 	.word	0x08000131
+ 8000084:	08000131 	.word	0x08000131
+ 8000088:	08000131 	.word	0x08000131
+ 800008c:	08000131 	.word	0x08000131
+ 8000090:	08000131 	.word	0x08000131
+ 8000094:	08000131 	.word	0x08000131
+ 8000098:	08000131 	.word	0x08000131
+ 800009c:	08000131 	.word	0x08000131
+ 80000a0:	08000131 	.word	0x08000131
+ 80000a4:	08000131 	.word	0x08000131
+ 80000a8:	08000131 	.word	0x08000131
+ 80000ac:	08000131 	.word	0x08000131
+ 80000b0:	08000131 	.word	0x08000131
+ 80000b4:	08000131 	.word	0x08000131
+ 80000b8:	08000131 	.word	0x08000131
+ 80000bc:	08000131 	.word	0x08000131
+ 80000c0:	08000131 	.word	0x08000131
+ 80000c4:	08000131 	.word	0x08000131
+ 80000c8:	08000131 	.word	0x08000131
+ 80000cc:	08000131 	.word	0x08000131
+ 80000d0:	08000131 	.word	0x08000131
+ 80000d4:	08000131 	.word	0x08000131
+ 80000d8:	08000131 	.word	0x08000131
+ 80000dc:	08000131 	.word	0x08000131
+ 80000e0:	08000131 	.word	0x08000131
+ 80000e4:	08000131 	.word	0x08000131
+ 80000e8:	08000131 	.word	0x08000131
+ 80000ec:	08000131 	.word	0x08000131
+ 80000f0:	08000131 	.word	0x08000131
+ 80000f4:	08000131 	.word	0x08000131
+ 80000f8:	08000131 	.word	0x08000131
+ 80000fc:	08000131 	.word	0x08000131
+ 8000100:	08000131 	.word	0x08000131
+ 8000104:	08000131 	.word	0x08000131
+ 8000108:	08000131 	.word	0x08000131
+ 800010c:	08000131 	.word	0x08000131
+ 8000110:	08000131 	.word	0x08000131
+ 8000114:	08000131 	.word	0x08000131
+ 8000118:	08000131 	.word	0x08000131
+ 800011c:	08000131 	.word	0x08000131
+ 8000120:	08000131 	.word	0x08000131
+ 8000124:	08000131 	.word	0x08000131
+ 8000128:	08000131 	.word	0x08000131
+ 800012c:	08000131 	.word	0x08000131
+
+08000130 <IRQ_ADC1_2>:
+int_vect_terminator():
+C:\Dokumente\GitHub\example_asm_project\tmp/isr.asm:307
+ 8000130:	e7fe      	b.n	8000130 <IRQ_ADC1_2>
+	...
+
+08000134 <RCC_SETUP>:
+RCC_SETUP():
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:12
+ 8000134:	490b      	ldr	r1, [pc, #44]	@ (8000164 <label3+0x8>)
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:14
+ 8000136:	f8c1 b000 	str.w	fp, [r1]
+
+0800013a <label1>:
+label1():
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:15
+ 800013a:	6848      	ldr	r0, [r1, #4]
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:16
+ 800013c:	2801      	cmp	r0, #1
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:17
+ 800013e:	d1fc      	bne.n	800013a <label1>
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:19
+ 8000140:	f8c1 a060 	str.w	sl, [r1, #96]	@ 0x60
+
+08000144 <label2>:
+label2():
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:20
+ 8000144:	6e48      	ldr	r0, [r1, #100]	@ 0x64
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:21
+ 8000146:	2801      	cmp	r0, #1
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:22
+ 8000148:	d0fc      	beq.n	8000144 <label2>
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:24
+ 800014a:	4a07      	ldr	r2, [pc, #28]	@ (8000168 <label3+0xc>)
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:25
+ 800014c:	4807      	ldr	r0, [pc, #28]	@ (800016c <label3+0x10>)
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:26
+ 800014e:	6010      	str	r0, [r2, #0]
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:28
+ 8000150:	4a07      	ldr	r2, [pc, #28]	@ (8000170 <label3+0x14>)
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:29
+ 8000152:	f04f 0012 	mov.w	r0, #18
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:30
+ 8000156:	6010      	str	r0, [r2, #0]
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:32
+ 8000158:	f8c1 b060 	str.w	fp, [r1, #96]	@ 0x60
+
+0800015c <label3>:
+label3():
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:33
+ 800015c:	6e48      	ldr	r0, [r1, #100]	@ 0x64
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:34
+ 800015e:	2801      	cmp	r0, #1
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:35
+ 8000160:	d1fc      	bne.n	800015c <label3>
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:38
+ 8000162:	4770      	bx	lr
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:12
+ 8000164:	42420000 	.word	0x42420000
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:24
+ 8000168:	40021004 	.word	0x40021004
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:25
+ 800016c:	00684402 	.word	0x00684402
+C:\Dokumente\GitHub\example_asm_project\tmp/config.asm:28
+ 8000170:	40022000 	.word	0x40022000
+
+08000174 <Start>:
+Start():
+C:\Dokumente\GitHub\example_asm_project\tmp/main.asm:13
+ 8000174:	f04f 0a00 	mov.w	sl, #0
+C:\Dokumente\GitHub\example_asm_project\tmp/main.asm:14
+ 8000178:	f04f 0b01 	mov.w	fp, #1
+C:\Dokumente\GitHub\example_asm_project\tmp/main.asm:18
+ 800017c:	f7ff ffda 	bl	8000134 <RCC_SETUP>
+
+08000180 <main_loop>:
+main_loop():
+C:\Dokumente\GitHub\example_asm_project\tmp/main.asm:25
+ 8000180:	e7fe      	b.n	8000180 <main_loop>

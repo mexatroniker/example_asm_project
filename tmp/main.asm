@@ -1,21 +1,14 @@
 @ <head>
-.syntax unified     @ синтаксис исходного кода
-.thumb              @ тип используемых инструкций Thumb
-.cpu cortex-m3      @ процессор
+.SYNTAX unified     @ синтаксис исходного кода
+.THUMB              @ тип используемых инструкций Thumb
+.CPU cortex-m3      @ процессор
 @ </head>
-	
-@ ------------
-@ ------------
-	
 
 					
-.section .asmcode
+.section .text.asmcode
 
-@ комментарий может начинаться с 
-@ также 
-@ и 
-					@ начало основной программа
-.global Start 		
+					@ начало основной программы
+.GLOBAL Start
 Start:              @ поместите код своей программы ниже
 					MOV    R10, 0
 					MOV    R11, 1
@@ -31,3 +24,4 @@ main_loop:
 
 					B       main_loop
 					
+
